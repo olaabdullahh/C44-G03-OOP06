@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\assignment3\\Day6OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\guestuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\guestuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\premiumuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\premiumuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\regularuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\regularuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\percentagediscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\percentagediscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\buyonegetonediscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\buyonegetonediscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\flatdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\flatdiscount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\e-commerce\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\e-commerce\\discount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\calculater\\maths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\calculater\\maths.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|e:\\assignment3\\day6oop\\assignment\\pointproject\\point3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{801E2CAE-6549-4441-A539-D20406768B24}|Assignment\\Assignment.csproj|solutionrelative:assignment\\pointproject\\point3d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{236A4A60-3F54-49F9-8037-27F95CFD4278}|Demo\\Demo.csproj|e:\\assignment3\\day6oop\\demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{236A4A60-3F54-49F9-8037-27F95CFD4278}|Demo\\Demo.csproj|solutionrelative:demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GuestUser.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\GuestUser.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\GuestUser.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\GuestUser.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\GuestUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:21:04.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PremiumUser.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\PremiumUser.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\PremiumUser.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\PremiumUser.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\PremiumUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:17:18.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegularUser.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\RegularUser.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\RegularUser.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\RegularUser.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\RegularUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:09:50.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\User.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\User.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\User.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:05:18.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BuyOneGetOneDiscount.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\BuyOneGetOneDiscount.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\BuyOneGetOneDiscount.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\BuyOneGetOneDiscount.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\BuyOneGetOneDiscount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:41:07.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FlatDiscount.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\FlatDiscount.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\FlatDiscount.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\FlatDiscount.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\FlatDiscount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:40:48.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PercentageDiscount.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\PercentageDiscount.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\PercentageDiscount.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\PercentageDiscount.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\PercentageDiscount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:39:05.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment\\Program.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\Program.cs",
+              "RelativeToolTip": "Assignment\\Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAqwIUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:14:40.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Discount.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\Discount.cs",
+              "RelativeDocumentMoniker": "Assignment\\E-commerce\\Discount.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\E-commerce\\Discount.cs",
+              "RelativeToolTip": "Assignment\\E-commerce\\Discount.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:24:01.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Maths.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\Calculater\\Maths.cs",
+              "RelativeDocumentMoniker": "Assignment\\Calculater\\Maths.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\Calculater\\Maths.cs",
+              "RelativeToolTip": "Assignment\\Calculater\\Maths.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:03:42.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Point3D.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Assignment\\PointProject\\Point3D.cs",
+              "RelativeDocumentMoniker": "Assignment\\PointProject\\Point3D.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Assignment\\PointProject\\Point3D.cs",
+              "RelativeToolTip": "Assignment\\PointProject\\Point3D.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwIQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:23:13.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\assignment3\\Day6OOP\\Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Demo\\Program.cs",
+              "ToolTip": "E:\\assignment3\\Day6OOP\\Demo\\Program.cs",
+              "RelativeToolTip": "Demo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T04:15:08.857Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
